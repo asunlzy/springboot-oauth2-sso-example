@@ -12,7 +12,7 @@
 - 环境不稳定：跨国网络连接波动，影响 OAuth2.0 授权码模式 的回调测试。
 - 沟通成本高：遇到配置问题时，缺乏及时的中文技术支持。
 
-为了解决这些问题，本 SSO教程 特别采用国内领先的 亿登科技 IDaaS (EIAM) 作为授权服务器进行演示。亿登IDaaS 完全遵循 OAuth2.0 标准协议，其 授权码模式 的实现逻辑与 Keycloak、AAD 等国际大厂高度一致。学会本教程，即可举一反三，轻松完成任意主流厂商的集成。
+为了解决这些问题，本 SSO教程 特别采用国内领先的 亿登 IDaaS 作为授权服务器进行演示。亿登 IDaaS 完全遵循 OAuth2.0 标准协议，其 授权码模式 的实现逻辑与 Keycloak、AAD 等国际大厂高度一致。学会本教程，即可举一反三，轻松完成任意主流厂商的集成。
 ## 🚀 快速开始：1分钟获取免费OAuth2.0测试环境
 👉 立即访问 [亿登科技官网](https://www.yidengtech.com/)
 - 极速注册：仅需 1分钟 即可快速注册免费账号。
@@ -21,7 +21,7 @@
 ## 本OAuth2.0教程涵盖的核心技术点
 - 协议深度解析：图解 OAuth2.0 核心配置流程，重点剖析 授权码模式 的安全性与交互时序。
 - 通用SSO集成步骤：适用于 Keycloak, Okta, Auth0, AWS Cognito, Azure AD (Entra ID) 的标准配置方法论。
-- 亿登IDaaS实战演练：如何在控制台创建OIDC/OAuth2.0应用、获取 Client ID/Client Secret 并配置回调地址 (Redirect URI)。
+- 亿登 IDaaS实战演练：如何在控制台创建OIDC/OAuth2.0应用、获取 Client ID/Client Secret 并配置回调地址 (Redirect URI)。
 - 代码级落地：提供完整的后端验证代码示例，助您快速打通 SSO单点登录 闭环。
 
 无论您是在寻找 Keycloak 的替代方案，还是需要在上线前对 AWS Cognito 配置进行本地验证，这篇 OAuth2.0教程 都将为您提供一套高效、通用且免费的 单点登录企业级身份认证 解决方案。
@@ -70,7 +70,7 @@ spring:
 <table>
    <tr>
       <td style="border: 1px solid black; padding: 0;">
-         <img src="./images/2.png" alt="亿登IDaaS oauth2.0 通用配置" style="display: block;">
+         <img src="./images/2.png" alt="亿登 IDaaS oauth2.0 通用配置" style="display: block;">
        </td>
    </tr>
 </table>
@@ -78,7 +78,7 @@ spring:
 <table>
    <tr>
       <td style="border: 1px solid black; padding: 0;">
-         <img src="./images/3.png" alt="亿登IDaaS oauth2.0 协议端点" style="display: block;">
+         <img src="./images/3.png" alt="亿登 IDaaS oauth2.0 协议端点" style="display: block;">
        </td>
    </tr>
 </table>
@@ -92,7 +92,7 @@ spring:
         registration:
           yidengtech-idaas:
             client-id: app_a474e196f97e470c865b927e55318086  #应用id
-            client-secret: e37d7155533f4270857faca7cd3aae46  #应用秘钥
+            client-secret: cs_2e36dd928a7041aea3a2e0ca22b24378  #应用秘钥
             scope: user.read
             redirect-uri: "{baseUrl}/login/oauth2/code/{registrationId}"
             client-authentication-method: post
@@ -101,7 +101,7 @@ spring:
           yidengtech-idaas:
             authorization-uri: https://idaas-api.yidengtech.com/third/oauth2/v1/app_a474e196f97e470c865b927e55318086/authorize
             token-uri: https://idaas-api.yidengtech.com/third/oauth2/v1/app_a474e196f97e470c865b927e55318086/token
-            user-info-uri: https://idaas-api.yidengtech.com/third/oauth2/v1/app_a474e196f97e470c865b927e55318086/user/info
+            user-info-uri: https://idaas-api.yidengtech.com/third/oauth2/v1/app_a474e196f97e470c865b927e55318086/userinfo
             user-name-attribute: username
 ```
 
@@ -118,7 +118,7 @@ spring:
 <table>
    <tr>
       <td style="border: 1px solid black; padding: 0;">
-         <img src="./images/4.png" alt="亿登IDaaS oauth2.0 属性映射" style="display: block;">
+         <img src="./images/4.png" alt="亿登 IDaaS oauth2.0 属性映射" style="display: block;">
        </td>
    </tr>
 </table>
@@ -130,7 +130,7 @@ spring:
 <table>
    <tr>
       <td style="border: 1px solid black; padding: 0;">
-         <img src="./images/5.png" alt="亿登IDaaS oauth2.0 应用授权" style="display: block;">
+         <img src="./images/5.png" alt="亿登 IDaaS oauth2.0 应用授权" style="display: block;">
        </td>
    </tr>
 </table>
@@ -142,7 +142,7 @@ spring:
 <table>
    <tr>
       <td style="border: 1px solid black; padding: 0;">
-         <img src="./images/6.png" alt="亿登IDaaS oauth2.0 登录界面" style="display: block;">
+         <img src="./images/6.png" alt="亿登 IDaaS oauth2.0 登录界面" style="display: block;">
        </td>
    </tr>
 </table>
@@ -154,7 +154,7 @@ spring:
 <table>
    <tr>
       <td style="border: 1px solid black; padding: 0;">
-         <img src="./images/7.png" alt="亿登IDaaS oauth2.0 登录成功" style="display: block;">
+         <img src="./images/7.png" alt="亿登 IDaaS oauth2.0 登录成功" style="display: block;">
        </td>
    </tr>
 </table>
